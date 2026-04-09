@@ -1,0 +1,125 @@
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Predven.exe.config
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Predven.exe
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Predven.pdb
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.csproj.AssemblyReference.cache
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.Login.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.Properties.Resources.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.csproj.GenerateResource.cache
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.csproj.CoreCompileInputs.cache
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.exe
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.pdb
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.Principal.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.FrmVentas.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.Productos.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.FrmCobrar.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.FrmProveedores.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.FrmGraficas.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.GRInventario.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.GRPrediccion.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.GRVentasMes.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.GRVentasProducto.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.FrmAyuda.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.FrmPrediccion.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CrystalDecisions.Data.AdoDotNetInterop.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CrystalDecisions.VSDesigner.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CrystalDecisions.Web.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.Shell.15.0.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.Interop.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\CRVsPackageLib.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.Shell.Framework.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\VsWebSite.Interop.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\System.Memory.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.Imaging.Interop.14.0.DesignTime.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.RpcContracts.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\System.Collections.Immutable.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\System.Buffers.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\EnvDTE.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.GraphModel.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\stdole.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\Microsoft.VisualStudio.GraphModel.xml
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\es\Microsoft.VisualStudio.Shell.15.0.resources.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\bin\Debug\es\Microsoft.VisualStudio.GraphModel.resources.dll
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.csproj.SuggestedBindingRedirects.cache
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.exe.config
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.FrmReporte.resources
+C:\Users\Daniela\OneDrive\Escritorio\Des e Imp Sis 5to\Predven\obj\Debug\Predven.csproj.Up2Date
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Predven.exe.config
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Predven.exe
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Predven.pdb
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalDecisions.Data.AdoDotNetInterop.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalDecisions.VSDesigner.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalDecisions.Web.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.Shell.15.0.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.Interop.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CRVsPackageLib.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.Shell.Framework.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\VsWebSite.Interop.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\System.Memory.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.Imaging.Interop.14.0.DesignTime.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.RpcContracts.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\System.Collections.Immutable.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\System.Buffers.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\EnvDTE.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.GraphModel.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\stdole.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Microsoft.VisualStudio.GraphModel.xml
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\es\Microsoft.VisualStudio.Shell.15.0.resources.dll
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\es\Microsoft.VisualStudio.GraphModel.resources.dll
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.csproj.AssemblyReference.cache
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.csproj.SuggestedBindingRedirects.cache
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.exe.config
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.Login.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.FrmAyuda.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.FrmCobrar.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.FrmGraficas.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.FrmPrediccion.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.FrmProveedores.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.FrmReporte.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.FrmVentas.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.GRInventario.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.GRPrediccion.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.GRVentasMes.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.GRVentasProducto.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.Principal.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.Productos.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.Properties.Resources.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.csproj.GenerateResource.cache
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.csproj.CoreCompileInputs.cache
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.csproj.Up2Date
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.exe
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.pdb
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.FrmTicket.resources
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalReport1.rpt
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\CrystalReport1.cs
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.FrmReportes.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.RPTVentasMes.resources
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Reportes\VentasPorMes.rpt
+C:\Users\hipol\Source\Repos\Predvencom\bin\Debug\Reportes\VentasPorMes.cs
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.RPTVentasPorDia.resources
+C:\Users\hipol\Source\Repos\Predvencom\obj\Debug\Predven.RPTVentasPorDiabtns.resources

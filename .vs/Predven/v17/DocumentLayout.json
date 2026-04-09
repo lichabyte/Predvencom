@@ -1,0 +1,521 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hipol\\source\\repos\\Predvencom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|c:\\users\\hipol\\source\\repos\\predvencom\\reportes\\ventaspordia.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:reportes\\ventaspordia.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\rptventaspordiabtns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:rptventaspordiabtns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\rptventaspordia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:rptventaspordia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\rptventaspordia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:rptventaspordia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\rptventaspordiabtns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:rptventaspordiabtns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:frmreportes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:frmreporte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\rptventasmes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:rptventasmes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\crystalreport1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:crystalreport1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\rptventasmes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:rptventasmes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\reportes\\ventaspormes.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:reportes\\ventaspormes.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:frmventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\frmcobrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:frmcobrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Predven||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\grprediccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:grprediccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\frmprediccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:frmprediccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\frmprediccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:frmprediccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\grventasproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:grventasproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\grventasmes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:grventasmes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\grinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:grinventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\frmgraficas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:frmgraficas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\frmayuda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:frmayuda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\principal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:principal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\grventasmes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:grventasmes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|C:\\Users\\hipol\\source\\repos\\Predvencom\\reporteee.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{8BC7537C-AB64-4442-BB46-E7E4D623E01E}|Predven.csproj|solutionrelative:reporteee.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RPTVentasPorDiabtns.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasPorDiabtns.cs",
+              "RelativeDocumentMoniker": "RPTVentasPorDiabtns.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasPorDiabtns.cs",
+              "RelativeToolTip": "RPTVentasPorDiabtns.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T23:13:58.189Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VentasPorDia.rpt",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Reportes\\VentasPorDia.rpt",
+              "RelativeDocumentMoniker": "Reportes\\VentasPorDia.rpt",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Reportes\\VentasPorDia.rpt*",
+              "RelativeToolTip": "Reportes\\VentasPorDia.rpt*",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPESURBVDhPrZRLaFxVHMZ/59w7k8lkJpmZTDJ5m1pJ2iY0JoWA0aKFUK1dtF2I2ampoggiSHAjaHFVRBA3FXSjuJFaqDbFCl1Z00JNMkmahGIe5lHznplM7rxn7sNFHp1JuvQPH/f\u002Bz\u002BX73fP4OPB/lmVZIr9v6XjhzKs9736WP/akWpieHLz63eUP9o8DqPmNq9TjP9r6bGfbYT\u002BKIhEU/A\u002BAfzdijHgrqvVcNn37\u002BvdfxrYia/nflfymrrGp7flTr1w42VaL112Mx1WEz\u002B3Am6dYMkvWspWdfK6zfT0ciW6GNlaSCW1zlyHzgQACkEKQSOXYjKWJ7FMyo\u002BN22jlxrK645\u002BJHl9u7ul9zl/kCu/4DwL0SIJ4kYD2a5MbALFoyy9me9z7tPv9G367tAHB31xQhUOS2sjLN71Y/q2KJ\u002BoCbrpYaOo9W0dVaw6G68uKSkmLHrr8AKIRASoFg\u002BymlJC5jPLDGuBm/zg9b3zIpBgn4SqjakcthQ5GPMfuAIHemKIQgYoSYNv5mSjzkYXKCX\u002BPX\u002BCX\u002BMxO5UeTO7IUoTIJUnJUOxVlZqjgrPcJe5jQtiWFapK0EwXSQgdQAhpKlyCzCMAxua7e4Ev6KSC6EJYwDQLX63NWXwGwD/KLS0Ta9YhGJ5ehP3GQmM4OOQTQVJbapoRs6mBAMD/H\u002BSi9fH7\u002BCoLgQ\u002BM2Hx52ZXM4T1nLVsysZ7\u002Bh8lks/hVA9TYQDc0QDQSyXiTQU0mMZMktpGqob6Xv9YyodFUREvAAo9djClBlf/LPOHbvTeVidaWlwsBzOMjvl59FYK\u002BH5p0mqcaQuMZZ02tUOLh57mxcrTuGyuQ4sWYnqZRvB0cl5IVhorPVWHGkoOe2wq8yuGYRXKxBZP3ZviOTWMk\u002Bl63mzs5e3unsRYvtAVsNxgsPDg2N/3bkFoMxO3GV24p6ZzNkSamnVM7XV5RdOd/hY2zLZ0EySIS/WP0ewe4J8/vInnGs7jyrlXrzWIilGgkODI/e3gXuxGb//G\u002BN3b2C3qZQU22muKaLBb8PpUPAWldN36BJNzlYsQMidiElQ5OOoFQDTCY1UYgshBaYliabAEJIyl4q3xI7fFkA17ZimubfcfB0AAugGbCZgcCbNUsRCURTq/ZLmgE5US7IcirO0EWNxXdtTKqsj84AF96GQiqZb9rnxxXSlXcXRWCFwq3rSXxQLLS5HE\u002BFNLYuRMjIpzcr3hdaXF3bfC4A1PsfI2RO\u002BLzI5/Z14It28Fc\u002BytBYfnZze\u002BHFqbm0opxuPHtzr14b/uJbL9\u002BXXf8LCnE6KaQGDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-04-09T01:23:30.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RPTVentasPorDia.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasPorDia.cs",
+              "RelativeDocumentMoniker": "RPTVentasPorDia.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasPorDia.cs [Design]",
+              "RelativeToolTip": "RPTVentasPorDia.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T22:51:02.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RPTVentasPorDia.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasPorDia.cs",
+              "RelativeDocumentMoniker": "RPTVentasPorDia.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasPorDia.cs",
+              "RelativeToolTip": "RPTVentasPorDia.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwCwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T22:51:35.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RPTVentasPorDiabtns.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasPorDiabtns.cs",
+              "RelativeDocumentMoniker": "RPTVentasPorDiabtns.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasPorDiabtns.cs [Design]",
+              "RelativeToolTip": "RPTVentasPorDiabtns.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T23:11:28.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Principal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Principal.cs",
+              "RelativeDocumentMoniker": "Principal.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Principal.cs [Design]",
+              "RelativeToolTip": "Principal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T05:48:26.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmReportes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmReportes.cs",
+              "RelativeDocumentMoniker": "FrmReportes.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmReportes.cs [Design]",
+              "RelativeToolTip": "FrmReportes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:54:44.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Principal.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Principal.cs",
+              "RelativeDocumentMoniker": "Principal.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Principal.cs",
+              "RelativeToolTip": "Principal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:25:28.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmReporte.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmReporte.cs",
+              "RelativeDocumentMoniker": "FrmReporte.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmReporte.cs [Design]",
+              "RelativeToolTip": "FrmReporte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:39:23.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmReportes.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmReportes.cs",
+              "RelativeDocumentMoniker": "FrmReportes.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmReportes.cs",
+              "RelativeToolTip": "FrmReportes.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAIAwwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T18:59:45.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RPTVentasMes.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasMes.cs",
+              "RelativeDocumentMoniker": "RPTVentasMes.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasMes.cs",
+              "RelativeToolTip": "RPTVentasMes.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA9wCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:20:27.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RPTVentasMes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasMes.cs",
+              "RelativeDocumentMoniker": "RPTVentasMes.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\RPTVentasMes.cs [Design]",
+              "RelativeToolTip": "RPTVentasMes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T18:09:20.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CrystalReport1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\CrystalReport1.cs",
+              "RelativeDocumentMoniker": "CrystalReport1.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\CrystalReport1.cs [Design]",
+              "RelativeToolTip": "CrystalReport1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:21:35.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VentasPorMes.rpt",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Reportes\\VentasPorMes.rpt",
+              "RelativeDocumentMoniker": "Reportes\\VentasPorMes.rpt",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Reportes\\VentasPorMes.rpt",
+              "RelativeToolTip": "Reportes\\VentasPorMes.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPESURBVDhPrZRLaFxVHMZ/59w7k8lkJpmZTDJ5m1pJ2iY0JoWA0aKFUK1dtF2I2ampoggiSHAjaHFVRBA3FXSjuJFaqDbFCl1Z00JNMkmahGIe5lHznplM7rxn7sNFHp1JuvQPH/f\u002Bz\u002BX73fP4OPB/lmVZIr9v6XjhzKs9736WP/akWpieHLz63eUP9o8DqPmNq9TjP9r6bGfbYT\u002BKIhEU/A\u002BAfzdijHgrqvVcNn37\u002BvdfxrYia/nflfymrrGp7flTr1w42VaL112Mx1WEz\u002B3Am6dYMkvWspWdfK6zfT0ciW6GNlaSCW1zlyHzgQACkEKQSOXYjKWJ7FMyo\u002BN22jlxrK645\u002BJHl9u7ul9zl/kCu/4DwL0SIJ4kYD2a5MbALFoyy9me9z7tPv9G367tAHB31xQhUOS2sjLN71Y/q2KJ\u002BoCbrpYaOo9W0dVaw6G68uKSkmLHrr8AKIRASoFg\u002BymlJC5jPLDGuBm/zg9b3zIpBgn4SqjakcthQ5GPMfuAIHemKIQgYoSYNv5mSjzkYXKCX\u002BPX\u002BCX\u002BMxO5UeTO7IUoTIJUnJUOxVlZqjgrPcJe5jQtiWFapK0EwXSQgdQAhpKlyCzCMAxua7e4Ev6KSC6EJYwDQLX63NWXwGwD/KLS0Ta9YhGJ5ehP3GQmM4OOQTQVJbapoRs6mBAMD/H\u002BSi9fH7\u002BCoLgQ\u002BM2Hx52ZXM4T1nLVsysZ7\u002Bh8lks/hVA9TYQDc0QDQSyXiTQU0mMZMktpGqob6Xv9YyodFUREvAAo9djClBlf/LPOHbvTeVidaWlwsBzOMjvl59FYK\u002BH5p0mqcaQuMZZ02tUOLh57mxcrTuGyuQ4sWYnqZRvB0cl5IVhorPVWHGkoOe2wq8yuGYRXKxBZP3ZviOTWMk\u002Bl63mzs5e3unsRYvtAVsNxgsPDg2N/3bkFoMxO3GV24p6ZzNkSamnVM7XV5RdOd/hY2zLZ0EySIS/WP0ewe4J8/vInnGs7jyrlXrzWIilGgkODI/e3gXuxGb//G\u002BN3b2C3qZQU22muKaLBb8PpUPAWldN36BJNzlYsQMidiElQ5OOoFQDTCY1UYgshBaYliabAEJIyl4q3xI7fFkA17ZimubfcfB0AAugGbCZgcCbNUsRCURTq/ZLmgE5US7IcirO0EWNxXdtTKqsj84AF96GQiqZb9rnxxXSlXcXRWCFwq3rSXxQLLS5HE\u002BFNLYuRMjIpzcr3hdaXF3bfC4A1PsfI2RO\u002BLzI5/Z14It28Fc\u002BytBYfnZze\u002BHFqbm0opxuPHtzr14b/uJbL9\u002BXXf8LCnE6KaQGDAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-04-08T18:19:29.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Productos.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Productos.cs",
+              "RelativeDocumentMoniker": "Productos.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Productos.cs",
+              "RelativeToolTip": "Productos.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAgwBsBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:32:37.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmVentas.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmVentas.cs",
+              "RelativeDocumentMoniker": "FrmVentas.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmVentas.cs",
+              "RelativeToolTip": "FrmVentas.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAQwPIAAACbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T05:24:50.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmCobrar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmCobrar.cs",
+              "RelativeDocumentMoniker": "FrmCobrar.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmCobrar.cs [Design]",
+              "RelativeToolTip": "FrmCobrar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T19:15:31.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Predven",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Predven.csproj",
+              "RelativeDocumentMoniker": "Predven.csproj",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Predven.csproj",
+              "RelativeToolTip": "Predven.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-03T02:15:48.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:35:08.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GRPrediccion.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\GRPrediccion.cs",
+              "RelativeDocumentMoniker": "GRPrediccion.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\GRPrediccion.cs [Design]",
+              "RelativeToolTip": "GRPrediccion.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T00:33:07.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAEwJ8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:16:07.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmPrediccion.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmPrediccion.cs",
+              "RelativeDocumentMoniker": "FrmPrediccion.cs",
+              "ToolTip": "C:\\Users\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\FrmPrediccion.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\FrmPrediccion.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:23:18.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmPrediccion.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmPrediccion.cs",
+              "RelativeDocumentMoniker": "FrmPrediccion.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmPrediccion.cs",
+              "RelativeToolTip": "FrmPrediccion.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T01:34:31.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "GRVentasProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\GRVentasProducto.cs",
+              "RelativeDocumentMoniker": "GRVentasProducto.cs",
+              "ToolTip": "C:\\Users\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\GRVentasProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\GRVentasProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T00:26:42.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GRVentasMes.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\GRVentasMes.cs",
+              "RelativeDocumentMoniker": "GRVentasMes.cs",
+              "ToolTip": "C:\\Users\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\GRVentasMes.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\GRVentasMes.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T00:30:40.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GRInventario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\GRInventario.cs",
+              "RelativeDocumentMoniker": "GRInventario.cs",
+              "ToolTip": "C:\\Users\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\GRInventario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\GRInventario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T00:19:40.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FrmGraficas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmGraficas.cs",
+              "RelativeDocumentMoniker": "FrmGraficas.cs",
+              "ToolTip": "C:\\Users\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\FrmGraficas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\FrmGraficas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T23:35:32.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FrmAyuda.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\FrmAyuda.cs",
+              "RelativeDocumentMoniker": "FrmAyuda.cs",
+              "ToolTip": "C:\\Users\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\FrmAyuda.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\..\\Daniela\\OneDrive\\Escritorio\\Des e Imp Sis 5to\\Predven\\FrmAyuda.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:36:58.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAEIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T04:01:16.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Principal.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Principal.Designer.cs",
+              "RelativeDocumentMoniker": "Principal.Designer.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Principal.Designer.cs",
+              "RelativeToolTip": "Principal.Designer.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAEwIgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T04:14:40.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "GRVentasMes.cs",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\GRVentasMes.cs",
+              "RelativeDocumentMoniker": "GRVentasMes.cs",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\GRVentasMes.cs",
+              "RelativeToolTip": "GRVentasMes.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T22:38:25.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Reporteee.xsd",
+              "DocumentMoniker": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Reporteee.xsd",
+              "RelativeDocumentMoniker": "Reporteee.xsd",
+              "ToolTip": "C:\\Users\\hipol\\source\\repos\\Predvencom\\Reporteee.xsd",
+              "RelativeToolTip": "Reporteee.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-03-12T19:48:39.674Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
